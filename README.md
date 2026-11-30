@@ -16,7 +16,7 @@ A small variational quantum classifier (a quantum circuit with trainable setting
 4. Reads out the circuit, passes the result through a small classical scoring layer, and picks one of **9 diagnoses**.
 5. Trains on a simulator, then runs the trained circuit on **real quantum hardware** and compares the two.
 
-**Data:** [Anemia Types Classification (Kaggle)](https://www.kaggle.com/datasets/ehababoelnaga/anemia-types-classification). The raw file is `diagnosed_cbc_data_v4.csv` (1,281 rows, 14 numeric columns plus a diagnosis). The cleaned version, `diagnosed_cbc_data_clean.csv`, has 1,207 rows (74 fewer; _[add: what the cleaning removed]_). After an 80/20 stratified split of the cleaned data, the files used for modelling are `cbc_train_lda.csv` (965 rows) and `cbc_test_lda.csv` (242 rows).
+**Data:** [Anemia Types Classification (Kaggle)](https://www.kaggle.com/datasets/ehababoelnaga/anemia-types-classification). The raw file is `diagnosed_cbc_data_v4.csv` (1,281 rows, 14 numeric columns plus a diagnosis). The cleaned version, `diagnosed_cbc_data_clean.csv`, has 1,207 rows (74 fewer; any impossible values like negatives or percentages over 100 and duplicates). Cleaning the data raised every score and roughly halved the noise (This doesn't prove the models got better). After an 80/20 stratified split of the cleaned data, the files used for modelling are `cbc_train_lda.csv` (965 rows) and `cbc_test_lda.csv` (242 rows).
 
 Related work (not reproduced here): a paper attempting a similar task with a pretrained ResNet50, https://arxiv.org/abs/2605.23324. Our model is built from scratch instead.
 
