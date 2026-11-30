@@ -4,7 +4,7 @@ A small variational quantum classifier (a quantum circuit with trainable setting
 
 > **Research prototype. Not for clinical use.** Nothing here is medical advice or a diagnostic tool.
 
-**Team:** Jacob Belenkiy, Owen Bianchi, Parth Jain, Gurucharan Mannur  **Course:** PHYS 323, Department of Physics and Astronomy, Purdue University  **Instructor:** Andreas Jung  **TA:** Noah Charles Singer  **License:** _[add]_
+**Team:** Jacob Belenkiy, Owen Bianchi, Parth Jain, Gurucharan Mannur  **Course:** PHYS 323, Department of Physics and Astronomy, Purdue University  **Instructor:** Andreas Jung  **TA:** Noah Charles Singer
 
 ---
 
