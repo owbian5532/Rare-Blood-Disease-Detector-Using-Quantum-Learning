@@ -1,6 +1,6 @@
 # Quantum Machine Learning for Anemia-Type Classification from Blood Counts
 
-A small variational quantum classifier (a quantum circuit with trainable settings) that predicts anemia type from routine complete blood count (CBC) measurements. The model is trained on a classical simulator and then run on a real superconducting quantum chip (IQM Garnet) through qBraid.
+A small variational quantum classifier (a quantum circuit with trainable settings) that predicts anemia type from routine complete blood count (CBC) measurements. The model is trained on a classical simulator and then run on a real superconducting quantum chip (IQM Garnet) through qBraid-QUEST (referred to as simply qBraid throughout the rest of this file).
 
 > **Research prototype. Not for clinical use.** Nothing here is medical advice or a diagnostic tool.
 
@@ -189,4 +189,4 @@ Diagnoses with at least about 145 training patients were classified correctly 78
 
 ## 9. Acknowledgements
 
-Simulator and circuit code are our own. Hardware access through qBraid; Qiskit used for circuit construction. Credits for the hardware runs were provided by Professor Andreas Jung's grant for qBraid.
+Simulator and circuit code are our own. Hardware access through qBraid-QUEST; Qiskit used for circuit construction. Credits for the hardware runs were provided by Professor Andreas Jung's grant for qBraid-QUEST.
