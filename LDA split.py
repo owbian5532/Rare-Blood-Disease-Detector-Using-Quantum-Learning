@@ -10,7 +10,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 
-INPUT_FILE = "diagnosed_cbc_data_v4.csv"
+INPUT_FILE = "diagnosed_cbc_data_clean.csv"
 
 N_PCS = 4
 METHOD = "lda"          # "lda" or "pca"
